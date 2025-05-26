@@ -1,5 +1,5 @@
 <h1>SÚMARIO</h1>
 <ol>
-<li><a href="">Geral</a></li>
-<li><a href="">Widgets</a></li>
+<li><a href="https://github.com/MuPeu/Aplicativo-Mostra/wiki/Geral">Geral</a></li>
+<li><a href="https://github.com/MuPeu/Aplicativo-Mostra/wiki/Widgets">Widgets</a></li>
 </ol>
