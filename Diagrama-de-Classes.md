@@ -1,5 +1,5 @@
-<h1>Diagrama de Classes</h1>
-<h3>Por Murilo Rangel e Gustavo Rezende</h3>
+<h1>DIAGRAMA DE CLASSES</h1>
+<p>Por Murilo Rangel e Gustavo Rezende</p>
 <br>
 <img src="https://github.com/user-attachments/assets/b99e05b1-c18e-4434-929e-16bd4be9f891" alt="Diagrama de Classes">
-<h4>Diagrama de Classes</h4>
+<p>Diagrama de Classes</p>
