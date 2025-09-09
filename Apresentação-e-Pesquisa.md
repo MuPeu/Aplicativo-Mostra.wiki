@@ -1,5 +1,3 @@
-<h1>APRESENTAÇÃO E PESQUISA</h1>
-
 <h2>Tema</h2>
 <p>
 O aplicativo foi desenvolvido para a Mostra Cultural de 2025, com o objetivo de apresentar os jogos que serviram de inspiração
