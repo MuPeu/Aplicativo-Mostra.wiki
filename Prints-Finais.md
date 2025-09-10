@@ -28,7 +28,3 @@
 <img src="https://github.com/user-attachments/assets/91ec01ee-717c-4358-b74e-11137bd21dd7" alt="Tela FNAF App - 3" width="66%">
 </div>
 
-<h2>Tela Extra - Lista de FNAFs (JSON)</h2>
-<div align="center">
-<img src="" alt="Tela JSON App" width="66%">
-</div>
